@@ -3,8 +3,8 @@
 ## Prerequisites & Fundamentals
  
 The foundations behind the labs and projects in this repo: what I studied and where I learned it.
-
- ### Computer Architecture
+ 
+### Computer Architecture
 **Sources**
 - *Τεχνολογία και Σχεδιασμός Ψηφιακών Συστημάτων* — Ιωάννης Βογιατζής
 - *Αρχιτεκτονική Υπολογιστών* — Ιωάννης Βογιατζής
@@ -29,14 +29,21 @@ The foundations behind the labs and projects in this repo: what I studied and wh
 **Sources**
 - *Operating System Concepts*, 10th Edition — Abraham Silberschatz, Peter Baer Galvin, Greg Gagne
  
+### Parallel Computing
+**Sources**
+- *Εισαγωγή στον Παράλληλο Υπολογισμό* — Γραμματή Πάντζιου, Βασίλειος Μάμαλης, Αλέξανδρος Τομαράς (Εκδόσεις Νέων Τεχνολογιών)
+- MPI (MPICH) university labs
+ 
 ### Linux & Bash
 **Sources**
 - My Linux notes — [GitHub](https://github.com/SteliosSpanos/study-notes)
 - *Linux: Χρήση και Προγραμματισμός*, 2η Έκδοση — Δημήτριος Καρολίδης
  
-### Backend & Web
+### Backend, Web & APIs
 **Sources**
 - *Java για λίγους* — Νικήτας Ν. Καρανικόλας
+- [Java Backend Developer (Spring Boot)](https://hyperskill.org/tracks/12) — Hyperskill (JetBrains Academy)
+- [MDN Web Docs – HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 - *Σχεσιακές Βάσεις Δεδομένων* — Χρήστος Π. Σκουρλάς
 - *Συστήματα Βάσεων Δεδομένων*, Τόμοι Α΄ & Β΄ — Χρήστος Σκουρλάς κ.ά. (Κάλλιπος)
 - *Designing Data-Intensive Applications* — Martin Kleppmann
@@ -62,3 +69,15 @@ The foundations behind the labs and projects in this repo: what I studied and wh
 **Sources**
 - [Terraform Documentation](https://developer.hashicorp.com/terraform/docs)
 - [Complete Terraform Course – From Beginner to Pro](https://www.youtube.com/watch?v=7xngnjfIlK4) — DevOps Directive (Sid Palas)
+ 
+### CI/CD (GitHub Actions)
+**Sources**
+- [GitHub Actions Documentation](https://docs.github.com/en/actions)
+ 
+## Other Background
+ 
+### Math & Signal Processing
+**Sources**
+- *Signals and Systems*, 2nd Edition — Alan V. Oppenheim, Alan S. Willsky, S. Hamid Nawab
+- *Ψηφιακή Επεξεργασία Σήματος* — Αναστασία Ν. Βελώνη, Νικόλαος Ι. Μυριδάκης (Εκδόσεις Λύχνος)
+ 
